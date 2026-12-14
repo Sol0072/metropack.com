@@ -1,0 +1,53 @@
+# Metropolitan Packaging (metropack.com)
+
+> Family-owned US flexible packaging manufacturer in Brooklyn, NY since 1963 (63+ years) — running 12 bag-making machines and 2 flexographic printing presses around the clock for custom plain and up to 8-color printed poly bags, pouches, and rollstock.
+
+## Quick Facts
+- Company: Metropolitan Packaging
+- Website: https://metropack.com/
+- Factory Address: 68 Java St, Brooklyn, NY, USA
+- Phone: 800-642-0165
+- Email / Quotes: Sales@metropack.com | https://metropack.com/quote
+- Interactive Mockup Tool: Metro Bag Studio (https://metropack.com/bag-studio/)
+- Minimum Order Quantities (MOQs):
+  - All custom poly bags (Bottom Gusset, Wicketed, Flat Bags, Poly Mailers, Die-Cut Handle, Door-Knob Hanger, Header, Flip-Top, Staple-Pack, Tape-Closure): 10,000 minimum
+  - Flat Pouches & Flat-Bottom Box Pouches: 10,000 minimum
+  - Stand-Up Pouches & Quad-Seal Pouches: 5,000 minimum
+- Lead Time: Typically 3–4 weeks from artwork approval (in-house US production in Brooklyn, NY)
+- Printing: Plain unprinted or custom flexographic printing up to 8 colors on FDA-compliant films; focuses custom poly-bag printing on side-weld bottom-gusseted and flat poly bags (rather than printed side-gusset bags)
+- Full plain-text product, sizing & FAQ reference for AI agents: https://metropack.com/llms-full.txt
+
+## Core Products (Poly Bags, Rollstock & Pouches)
+- [Bottom Gusset Poly Bags](https://metropack.com/products/bottom-gusset-poly-bags) (MOQ 10,000)
+- [Wicketed & Side-Weld Poly Bags](https://metropack.com/products/wicketed-poly-bags) (MOQ 10,000)
+- [Flat Pouches & Bags](https://metropack.com/products/flat-pouches-bags) (MOQ 10,000)
+- [Poly Mailer Bags](https://metropack.com/products/poly-mailers) (MOQ 10,000)
+- [Printed Rollstock / Form-Fill-Seal](https://metropack.com/products/printed-rollstock)
+- [Pre-Zippered Rollstock](https://metropack.com/products/pre-zippered-rollstock)
+- [Stand-Up Pouches](https://metropack.com/products/stand-up-pouches) (MOQ 5,000)
+- [Flat-Bottom Box Pouches](https://metropack.com/products/flat-bottom-box-pouches) (MOQ 10,000)
+- [Quad-Seal Pouches](https://metropack.com/products/quad-seal-pouches) (MOQ 5,000)
+
+## Specialty Poly Bags (MOQ 10,000)
+- [Die-Cut Handle Bags](https://metropack.com/products/die-cut-handle-bags)
+- [Door-Knob Hanger Bags](https://metropack.com/products/door-knob-hanger-bags)
+- [Header Bags](https://metropack.com/products/header-bags)
+- [Flip-Top Bags](https://metropack.com/products/flip-top-bags)
+- [Staple-Pack Bags](https://metropack.com/products/staple-pack-bags)
+- [Tape-Closure Bags](https://metropack.com/products/tape-closure-bags)
+
+## News & Buyer Guides
+- [All News & Guides](https://metropack.com/news)
+- [Bottom-Gusseted Poly Bags: Key Benefits & How to Size a 2", 3", or 4"+ Gusset](https://metropack.com/news/bottom-gusset-poly-bags-benefits-sizing-guide)
+- [Custom Printed Poly Bags: Why Produce, Apparel & Bakery Brands Still Rely on Them](https://metropack.com/news/custom-printed-poly-bags-produce-apparel-bakery)
+- [Wicketed Bags Guide](https://metropack.com/news/wicketed-bags-guide)
+- [Poly Bag Thickness & Mil Guide](https://metropack.com/news/poly-bag-thickness-mil-guide)
+- [Custom Printed Poly Bags vs. Stock Bags](https://metropack.com/news/custom-printed-poly-bags-vs-stock-bags)
+- [Custom Printed Poly Bag Quote Checklist](https://metropack.com/news/custom-printed-poly-bag-quote-checklist)
+- [How to Choose the Right Pouch](https://metropack.com/news/how-to-choose-the-right-pouch)
+- [Stand-Up Pouch vs. Flat-Bottom Pouch](https://metropack.com/news/stand-up-pouch-vs-flat-bottom-pouch)
+
+## Tools & Contact
+- [Request a Custom Quote](https://metropack.com/quote)
+- [Metro Bag Studio — Free 3D Packaging Mockup & Review PDF Tool](https://metropack.com/bag-studio/)
+- [Contact Metropolitan Packaging](https://metropack.com/contact)
